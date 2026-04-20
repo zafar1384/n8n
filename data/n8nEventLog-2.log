@@ -1,0 +1,2 @@
+{"__type":"$$EventMessageAudit","id":"7cac7baf-92c7-43ce-bccc-75bd6f4cc1d4","ts":"2026-04-12T08:18:15.871+01:00","eventName":"n8n.audit.user.login.success","message":"n8n.audit.user.login.success","payload":{"userId":"d9511fbb-9129-4139-bf3e-3a0fc92bd3e3","_email":"zafar.eff@gmail.com","_firstName":"Zafar","_lastName":"Iqbal","globalRole":"global:owner","authenticationMethod":"email"}}
+{"__type":"$$EventMessageConfirm","confirm":"7cac7baf-92c7-43ce-bccc-75bd6f4cc1d4","ts":"2026-04-12T08:18:15.871+01:00","source":{"id":"0","name":"eventBus"}}
